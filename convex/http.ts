@@ -3,8 +3,7 @@ import { httpAction } from "./_generated/server";
 import { Webhook } from "svix";
 import { WebhookEvent } from "@clerk/nextjs/server";
 import { api } from "./_generated/api";
-import { createHmac } from "crypto";
-
+import crypto from "crypto";
 const http = httpRouter();
 
 http.route({
@@ -20,7 +19,7 @@ http.route({
 
     try {
       const webhookSecret = process.env.RAZORPAY_WEBHOOK_SECRET!;
-      const hmac = createHmac("sha256", webhookSecret);
+      const hmac = crypto.createHmac("sha256", webhookSecret);
       const computedSignature = hmac.update(payloadString).digest("hex");
 
       if (computedSignature !== signature) {

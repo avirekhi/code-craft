@@ -102,7 +102,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to see the a
 6. **Open a Pull Request** – Go to the original repo and submit a PR!
 
 # License
-This project, **[CodeCraft](https://github.com/saran772/code-craft)**, is licensed under the MIT License.
+This project, **[CodeCraft](https://github.com/avirekhi/code-craft)**, is licensed under the MIT License.
 
 A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
@@ -127,8 +127,8 @@ A short and simple permissive license with conditions only requiring preservatio
 
 * ## 👨‍💻 Maintainer
 
-**Saranpreet Singh**
+**Avideep Kaur**
 
-- GitHub: https://github.com/saran772
-- LinkedIn: https://www.linkedin.com/in/saranpreet-singh-057a55291/
-- Email: saranpreetsinghsabharwal@gmail.com
+- GitHub: https://github.com/avirekhi
+- LinkedIn: https://www.linkedin.com/in/avideep-kaur/
+- Email: kauravideep2@gmail.com
